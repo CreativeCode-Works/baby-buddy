@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baby Buddy — Style 4: Dark Premium</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #0A0A12;
+    color: #E4E4F0;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.1) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(236, 72, 153, 0.08) 0px, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  .mono { font-family: 'JetBrains Mono', monospace; font-feature-settings: "tnum"; }
+  .glass {
+    background: rgba(20, 20, 32, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .grad-text {
+    background: linear-gradient(135deg, #818CF8 0%, #C084FC 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .grad-bg { background: linear-gradient(135deg, #6366F1 0%, #A855F7 100%); }
+  .glow { box-shadow: 0 0 40px rgba(99, 102, 241, 0.3); }
+  .ink-2 { color: #9595B0; }
+  .ink-3 { color: #5C5C75; }
+</style>
+</head>
+<body class="min-h-screen">
+  <!-- Header -->
+  <header class="border-b border-white/5">
+    <div class="mx-auto max-w-3xl px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl grad-bg flex items-center justify-center glow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M3 21v-2a7 7 0 0 1 14 0v2"/></svg>
+        </div>
+        <div>
+          <h1 class="text-base font-bold tracking-tight">Baby Buddy</h1>
+          <p class="text-xs ink-3 -mt-0.5">Towers Family</p>
+        </div>
+      </div>
+      <nav class="flex items-center gap-6 text-sm">
+        <span class="ink-2">Kyle</span>
+        <a class="text-white font-medium" href="#">Settings</a>
+        <a class="ink-2" href="#">Sign out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-6 py-8 space-y-6">
+    <!-- Hero stat / active timer -->
+    <section class="glass rounded-2xl p-6 flex items-center justify-between glow">
+      <div class="flex items-center gap-4">
+        <div class="w-14 h-14 rounded-2xl grad-bg flex items-center justify-center text-2xl">😴</div>
+        <div>
+          <p class="text-xs ink-3 uppercase tracking-wider">Currently napping</p>
+          <p class="mono text-3xl font-bold grad-text">59:12</p>
+        </div>
+      </div>
+      <button class="px-5 py-2.5 bg-white/10 hover:bg-white/20 border border-white/10 text-white rounded-xl text-sm font-medium transition">Stop timer</button>
+    </section>
+
+    <!-- Children -->
+    <section class="glass rounded-2xl p-6">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xs uppercase tracking-wider ink-3 font-semibold">Children</h2>
+        <button class="text-xs ink-2 hover:text-white">+ Add child</button>
+      </div>
+      <div class="flex gap-2">
+        <button class="px-5 py-2 grad-bg text-white rounded-lg text-sm font-medium glow">Malcolm</button>
+        <button class="px-5 py-2 bg-white/5 border border-white/5 ink-2 rounded-lg text-sm font-medium">Eloise</button>
+      </div>
+    </section>
+
+    <!-- Quick Log -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-xs uppercase tracking-wider ink-3 font-semibold">Quick log</h2>
+        <button class="text-xs ink-2 hover:text-white">+ One-off event</button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <button class="glass rounded-2xl p-5 text-left hover:border-white/20 transition group">
+          <div class="text-3xl mb-3">🍼</div>
+          <p class="font-semibold text-sm">Feeding</p>
+          <p class="text-xs ink-3 mt-0.5 mono">2h ago</p>
+        </button>
+        <button class="glass rounded-2xl p-5 text-left hover:border-white/20 transition">
+          <div class="text-3xl mb-3">😴</div>
+          <p class="font-semibold text-sm">Sleep</p>
+          <p class="text-xs grad-text mt-0.5 mono font-semibold">running</p>
+        </button>
+        <button class="glass rounded-2xl p-5 text-left hover:border-white/20 transition">
+          <div class="text-3xl mb-3">👶</div>
+          <p class="font-semibold text-sm">Diaper</p>
+          <p class="text-xs ink-3 mt-0.5 mono">1h ago</p>
+        </button>
+        <button class="glass rounded-2xl p-5 text-left hover:border-white/20 transition">
+          <div class="text-3xl mb-3">🎯</div>
+          <p class="font-semibold text-sm">Tummy time</p>
+          <p class="text-xs ink-3 mt-0.5 mono">today</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Recent Activities -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-xs uppercase tracking-wider ink-3 font-semibold">Recent activity</h2>
+        <button class="text-xs ink-2 hover:text-white">Export CSV ↓</button>
+      </div>
+      <div class="glass rounded-2xl overflow-hidden divide-y divide-white/5">
+        <div class="flex items-center gap-4 px-5 py-4 hover:bg-white/5 cursor-pointer">
+          <div class="w-10 h-10 rounded-xl bg-white/5 border border-white/5 flex items-center justify-center text-lg">🍼</div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Feeding</p>
+            <p class="text-xs ink-3">Bottle · 4oz · Kyle</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">19:57</p>
+            <p class="text-xs mono ink-3">1h 12m</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-4 hover:bg-white/5 cursor-pointer">
+          <div class="w-10 h-10 rounded-xl grad-bg flex items-center justify-center text-lg glow">😴</div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Sleep <span class="ml-2 inline-flex items-center gap-1 text-xs grad-text">● live</span></p>
+            <p class="text-xs ink-3">Crib · Kyle</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">19:00</p>
+            <p class="text-xs mono grad-text font-semibold">59:12</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-4 hover:bg-white/5 cursor-pointer">
+          <div class="w-10 h-10 rounded-xl bg-white/5 border border-white/5 flex items-center justify-center text-lg">👶</div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Diaper</p>
+            <p class="text-xs ink-3">Wet · Sarah</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">18:42</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-center text-xs ink-3 pt-2">Style 4 · Dark Premium</p>
+  </main>
+</body>
+</html>

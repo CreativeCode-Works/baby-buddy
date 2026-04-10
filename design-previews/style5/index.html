@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baby Buddy — Style 5: Editorial</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #F8F6F1;
+    color: #1A1A1A;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .display { font-family: 'Fraunces', Georgia, serif; font-feature-settings: "ss01", "ss02"; letter-spacing: -0.02em; }
+  .label { font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.12em; font-size: 11px; font-weight: 600; }
+  .ink-2 { color: #555548; }
+  .ink-3 { color: #8C8C7A; }
+  .accent { color: #B8956A; }
+  .border-rule { border-color: #E0DCD0; }
+  .num { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Masthead -->
+  <header class="border-b border-rule">
+    <div class="mx-auto max-w-3xl px-8 py-8">
+      <div class="flex items-baseline justify-between mb-2">
+        <p class="label ink-3">Vol. III · No. 247</p>
+        <p class="label ink-3">Tuesday, April 8, 2026</p>
+      </div>
+      <div class="flex items-center justify-between">
+        <h1 class="display text-5xl font-bold tracking-tight">Baby Buddy</h1>
+        <nav class="flex items-baseline gap-6 text-sm">
+          <span class="ink-2">Kyle</span>
+          <a class="font-semibold border-b-2 border-current" href="#">Settings</a>
+          <a class="ink-2" href="#">Sign out</a>
+        </nav>
+      </div>
+      <p class="display italic text-lg ink-2 mt-2">A daily chronicle of small moments — Towers Family</p>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-8 py-10 space-y-12">
+
+    <!-- Currently napping -->
+    <section class="border-l-2 border-current pl-5 py-2">
+      <p class="label ink-3 mb-1">Currently · Sleep</p>
+      <p class="display text-4xl font-bold num">59 minutes, 12 seconds</p>
+      <p class="display italic ink-2 mt-1">Started at 7:00 PM in the crib · started by Kyle</p>
+      <button class="mt-3 text-sm font-semibold border-b border-current">Stop the timer →</button>
+    </section>
+
+    <hr class="border-rule" />
+
+    <!-- Children -->
+    <section>
+      <p class="label ink-3 mb-3">The Children</p>
+      <div class="flex items-baseline justify-between">
+        <div class="flex gap-6 items-baseline">
+          <button class="display text-3xl font-bold border-b-2 border-current">Malcolm</button>
+          <button class="display text-3xl font-bold ink-3">Eloise</button>
+        </div>
+        <button class="text-sm font-semibold border-b border-current">+ Add a child</button>
+      </div>
+    </section>
+
+    <hr class="border-rule" />
+
+    <!-- Quick Log -->
+    <section>
+      <div class="flex items-baseline justify-between mb-5">
+        <p class="label ink-3">Log an Activity</p>
+        <button class="text-sm font-semibold border-b border-current">+ One-off event</button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule">
+        <button class="bg-[#F8F6F1] hover:bg-white p-6 text-left transition">
+          <div class="text-3xl mb-2">🍼</div>
+          <p class="display text-xl font-bold">Feeding</p>
+          <p class="text-xs ink-3 mt-1">Last at 7:57 PM</p>
+        </button>
+        <button class="bg-[#F8F6F1] hover:bg-white p-6 text-left transition">
+          <div class="text-3xl mb-2">😴</div>
+          <p class="display text-xl font-bold">Sleep</p>
+          <p class="text-xs accent mt-1 num">In progress 59:12</p>
+        </button>
+        <button class="bg-[#F8F6F1] hover:bg-white p-6 text-left transition">
+          <div class="text-3xl mb-2">👶</div>
+          <p class="display text-xl font-bold">Diaper</p>
+          <p class="text-xs ink-3 mt-1">Last at 6:42 PM</p>
+        </button>
+        <button class="bg-[#F8F6F1] hover:bg-white p-6 text-left transition">
+          <div class="text-3xl mb-2">🎯</div>
+          <p class="display text-xl font-bold">Tummy Time</p>
+          <p class="text-xs ink-3 mt-1">Last at 5:30 PM</p>
+        </button>
+      </div>
+    </section>
+
+    <hr class="border-rule" />
+
+    <!-- Recent Activities -->
+    <section>
+      <div class="flex items-baseline justify-between mb-5">
+        <p class="label ink-3">Today's Chronicle</p>
+        <button class="text-sm font-semibold border-b border-current">Download CSV ↓</button>
+      </div>
+
+      <article class="py-5 border-b border-rule cursor-pointer hover:bg-white/40 -mx-4 px-4 transition">
+        <div class="flex items-baseline justify-between">
+          <div class="flex-1">
+            <p class="label accent mb-1">7:57 PM · Feeding</p>
+            <h3 class="display text-2xl font-bold mb-1">A bottle of four ounces</h3>
+            <p class="display italic text-sm ink-2">Logged by Kyle · lasted one hour and twelve minutes</p>
+          </div>
+          <p class="display text-xs ink-3 num">№ 247</p>
+        </div>
+      </article>
+
+      <article class="py-5 border-b border-rule cursor-pointer hover:bg-white/40 -mx-4 px-4 transition">
+        <div class="flex items-baseline justify-between">
+          <div class="flex-1">
+            <p class="label accent mb-1">6:42 PM · Diaper</p>
+            <h3 class="display text-2xl font-bold mb-1">Wet, no further notes</h3>
+            <p class="display italic text-sm ink-2">Logged by Sarah</p>
+          </div>
+          <p class="display text-xs ink-3 num">№ 246</p>
+        </div>
+      </article>
+
+      <article class="py-5 border-b border-rule cursor-pointer hover:bg-white/40 -mx-4 px-4 transition">
+        <div class="flex items-baseline justify-between">
+          <div class="flex-1">
+            <p class="label accent mb-1">5:30 PM · Tummy Time</p>
+            <h3 class="display text-2xl font-bold mb-1">Fifteen vigorous minutes</h3>
+            <p class="display italic text-sm ink-2">Logged by Kyle</p>
+          </div>
+          <p class="display text-xs ink-3 num">№ 245</p>
+        </div>
+      </article>
+    </section>
+
+    <p class="text-center label ink-3 pt-6">Style 5 · Editorial</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baby Buddy — Style 2: Modern & Clean</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; background: #FAFAFA; -webkit-font-smoothing: antialiased; }
+  .mono { font-family: 'JetBrains Mono', monospace; font-feature-settings: "tnum"; }
+  .ink { color: #09090B; }
+  .ink-2 { color: #52525B; }
+  .ink-3 { color: #A1A1AA; }
+  .border-faint { border-color: #E4E4E7; }
+  .accent { color: #6366F1; }
+  .accent-bg { background: #6366F1; }
+</style>
+</head>
+<body class="ink min-h-screen">
+  <!-- Header -->
+  <header class="border-b border-faint bg-white">
+    <div class="mx-auto max-w-3xl px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-7 h-7 rounded-md bg-zinc-900 flex items-center justify-center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M3 21v-2a7 7 0 0 1 14 0v2"/></svg>
+        </div>
+        <h1 class="text-base font-semibold tracking-tight">Baby Buddy</h1>
+        <span class="text-xs ink-3">/</span>
+        <span class="text-xs ink-2">Towers Family</span>
+      </div>
+      <nav class="flex items-center gap-6 text-sm">
+        <span class="ink-2">Kyle</span>
+        <a class="ink font-medium" href="#">Settings</a>
+        <a class="ink-2" href="#">Sign out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-6 py-8 space-y-8">
+    <!-- Children -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h2 class="text-sm font-semibold uppercase tracking-wider ink-3">Children</h2>
+        </div>
+        <button class="flex items-center gap-1.5 text-sm ink-2 hover:ink">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          Add child
+        </button>
+      </div>
+      <div class="bg-white border border-faint rounded-lg p-1 inline-flex gap-1">
+        <button class="px-4 py-1.5 bg-zinc-900 text-white rounded-md text-sm font-medium">Malcolm</button>
+        <button class="px-4 py-1.5 ink-2 hover:ink rounded-md text-sm font-medium">Eloise</button>
+      </div>
+    </section>
+
+    <!-- Quick Log -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-sm font-semibold uppercase tracking-wider ink-3">Quick log</h2>
+        <button class="text-sm ink-2 hover:ink">+ One-off event</button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <button class="bg-white border border-faint hover:border-zinc-900 rounded-lg p-4 text-left transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mb-3 ink-2"><path d="M8 2h8M9 2v3a3 3 0 0 0 3 3v0a3 3 0 0 0 3-3V2"/><path d="M9 11h6v9a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-9z"/></svg>
+          <p class="font-semibold text-sm">Feeding</p>
+          <p class="text-xs ink-3 mt-0.5">Last 2h ago</p>
+        </button>
+        <button class="bg-white border border-faint hover:border-zinc-900 rounded-lg p-4 text-left transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mb-3 ink-2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <p class="font-semibold text-sm">Sleep</p>
+          <p class="text-xs accent mt-0.5 mono">59:12 running</p>
+        </button>
+        <button class="bg-white border border-faint hover:border-zinc-900 rounded-lg p-4 text-left transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mb-3 ink-2"><rect x="3" y="6" width="18" height="12" rx="2"/></svg>
+          <p class="font-semibold text-sm">Diaper</p>
+          <p class="text-xs ink-3 mt-0.5">Last 1h ago</p>
+        </button>
+        <button class="bg-white border border-faint hover:border-zinc-900 rounded-lg p-4 text-left transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mb-3 ink-2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <p class="font-semibold text-sm">Tummy time</p>
+          <p class="text-xs ink-3 mt-0.5">Today</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Recent Activities -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-sm font-semibold uppercase tracking-wider ink-3">Recent activity</h2>
+        <button class="text-sm ink-2 hover:ink">Export CSV ↓</button>
+      </div>
+      <div class="bg-white border border-faint rounded-lg overflow-hidden divide-y divide-zinc-100">
+        <div class="flex items-center gap-4 px-4 py-3 hover:bg-zinc-50 cursor-pointer">
+          <div class="w-8 h-8 rounded-md bg-zinc-100 flex items-center justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2h8M9 2v3a3 3 0 0 0 3 3v0a3 3 0 0 0 3-3V2"/><path d="M9 11h6v9a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-9z"/></svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Feeding</p>
+            <p class="text-xs ink-3">Bottle · 4oz · Kyle</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">19:57</p>
+            <p class="text-xs mono ink-3">1h 12m</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 px-4 py-3 hover:bg-zinc-50 cursor-pointer">
+          <div class="w-8 h-8 rounded-md bg-zinc-100 flex items-center justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Sleep <span class="ml-1.5 inline-block w-1.5 h-1.5 rounded-full accent-bg animate-pulse"></span></p>
+            <p class="text-xs ink-3">Crib · Kyle</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">19:00</p>
+            <p class="text-xs mono accent">59:12</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 px-4 py-3 hover:bg-zinc-50 cursor-pointer">
+          <div class="w-8 h-8 rounded-md bg-zinc-100 flex items-center justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/></svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium">Diaper</p>
+            <p class="text-xs ink-3">Wet · Sarah</p>
+          </div>
+          <div class="text-right">
+            <p class="text-xs mono ink-2">18:42</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-center text-xs ink-3 pt-4">Style 2 · Modern & Clean</p>
+  </main>
+</body>
+</html>
